@@ -1,3 +1,32 @@
+# 개요
+Spring Boot 애플리케이션에서 Prometheus와 Grafana를 사용하여 메트릭을 수집하고 시각화하는 방법에 대한 가이드입니다.
+# 도커
+- Prometheus: spring acutuator에서 제공하는 메트릭을 수집
+- Grafana: Prometheus에서 수집한 메트릭을 시각화
+# 실행방법
+- Spring Boot 애플리케이션 실행
+- http://localhost:8080/first, http://localhost:8080/second 엔드포인트 임의의 횟수 호출
+- 도커 컴포즈로 Prometheus와 Grafana 실행
+  ```bash
+  docker-compose up -d
+  ```
+- localhost:3000으로 접속
+- admin/admin으로 로그인
+- Prometheus Datasource 추가
+  ![이미지](https://ibb.co/8nPLtRB4)
+  ![이미지](https://ibb.co/v2YZXXB)
+- 대시보드 생성
+  ![이미지](https://ibb.co/BH259kQf)
+
+- Add Visualization 클릭
+- Datasource로 Prometheus선택
+- Metric으로 http_server_Requests_seconds_count 선택
+- Label Filters에 uri != /actuator/prometheus 추가
+- +Operation 버튼 클릭 후 Range functions에 increase 함수 선택
+- Range를 1m으로 변경
+- Save Dashboard 버튼을 클릭하여 저장
+  ![이미지](https://ibb.co/cSRTxmwG)
+# 커밋로그
 1. Spring Initializr로 프로젝트 생성
     - Spring Actuator
     - Spring Web
