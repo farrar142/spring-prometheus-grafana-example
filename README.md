@@ -37,3 +37,25 @@
       static_configs:
         - targets: ['host.docker.internal:8080']
     ```
+6. 도커 컴포즈로 Prometheus와 Grafana 컨테이너 생성
+   ```yml
+    services:
+      prometheus:
+        image: prom/prometheus
+        container_name: prometheus
+        volumes:
+          - ./prometheus.yml:/etc/prometheus/prometheus.yml
+          - prometheus_data:/prometheus
+        ports:
+          - "9090:9090"
+        restart: unless-stopped
+      grafana:
+        image: grafana/grafana
+        container_name: grafana
+        ports:
+          - "3000:3000"
+        restart: unless-stopped
+    
+    volumes:
+      prometheus_data:
+   ```
