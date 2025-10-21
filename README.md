@@ -13,10 +13,10 @@ Spring Boot 애플리케이션에서 Prometheus와 Grafana를 사용하여 메�
 - localhost:3000으로 접속
 - admin/admin으로 로그인
 - Prometheus Datasource 추가
-  ![이미지](https://ibb.co/8nPLtRB4)
-  ![이미지](https://ibb.co/v2YZXXB)
+  [이미지](https://ibb.co/8nPLtRB4)
+  [이미지](https://ibb.co/v2YZXXB)
 - 대시보드 생성
-  ![이미지](https://ibb.co/BH259kQf)
+  [이미지](https://ibb.co/BH259kQf)
 
 - Add Visualization 클릭
 - Datasource로 Prometheus선택
@@ -25,7 +25,7 @@ Spring Boot 애플리케이션에서 Prometheus와 Grafana를 사용하여 메�
 - +Operation 버튼 클릭 후 Range functions에 increase 함수 선택
 - Range를 1m으로 변경
 - Save Dashboard 버튼을 클릭하여 저장
-  ![이미지](https://ibb.co/cSRTxmwG)
+  [이미지](https://ibb.co/cSRTxmwG)
 # 커밋로그
 1. Spring Initializr로 프로젝트 생성
     - Spring Actuator
@@ -92,10 +92,10 @@ Spring Boot 애플리케이션에서 Prometheus와 Grafana를 사용하여 메�
    - localhost:3000으로 접속
    - admin/admin으로 로그인
    - Prometheus Datasource 추가
-      ![이미지](https://ibb.co/8nPLtRB4)
-      ![이미지](https://ibb.co/v2YZXXB)
+      [이미지](https://ibb.co/8nPLtRB4)
+      [이미지](https://ibb.co/v2YZXXB)
    - 대시보드 생성
-      ![이미지](https://ibb.co/BH259kQf)
+      [이미지](https://ibb.co/BH259kQf)
    
    - Add Visualization 클릭
      - Datasource로 Prometheus선택
@@ -104,4 +104,4 @@ Spring Boot 애플리케이션에서 Prometheus와 Grafana를 사용하여 메�
      - +Operation 버튼 클릭 후 Range functions에 increase 함수 선택
      - Range를 1m으로 변경
      - Save Dashboard 버튼을 클릭하여 저장
-     ![이미지](https://ibb.co/cSRTxmwG)
+     [이미지](https://ibb.co/cSRTxmwG)
