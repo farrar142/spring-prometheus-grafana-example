@@ -26,3 +26,14 @@
         }
     }
     ```
+5. Spring의 메트릭 수집을 위한 prometheus.yml 작성
+    ```yml
+   global:
+    scrape_interval: 15s
+    
+    scrape_configs:
+    - job_name: prometheus
+      metrics_path: '/actuator/prometheus'
+      static_configs:
+        - targets: ['host.docker.internal:8080']
+    ```
