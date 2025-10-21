@@ -98,10 +98,10 @@ Spring Boot 애플리케이션에서 Prometheus와 Grafana를 사용하여 메�
       [이미지](https://ibb.co/BH259kQf)
    
    - Add Visualization 클릭
-     - Datasource로 Prometheus선택
-     - Metric으로 http_server_Requests_seconds_count 선택
-     - Label Filters에 uri != /actuator/prometheus 추가
-     - +Operation 버튼 클릭 후 Range functions에 increase 함수 선택
-     - Range를 1m으로 변경
-     - Save Dashboard 버튼을 클릭하여 저장
-     [이미지](https://ibb.co/cSRTxmwG)
+   - Datasource로 Prometheus선택
+   - Metric으로 http_server_Requests_seconds_count 선택
+   - Label Filters에 uri != /actuator/prometheus 추가
+   - +Operation 버튼 클릭 후 Range functions에 increase 함수 선택
+   - Range를 1m으로 변경
+   - Save Dashboard 버튼을 클릭하여 저장
+   [이미지](https://ibb.co/cSRTxmwG)
